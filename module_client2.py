@@ -1,0 +1,14 @@
+import arithmatic as AR
+
+def main():
+    value1 = int(input("Enter First Number: "))
+    value2 = int(input("Enter second Number: "))
+
+    Ans = AR.addition(value1,value2)
+    print("addition is:",Ans)
+
+    Ans = AR.Substraction(value1,value2)
+    print("Substraction is:",Ans)
+
+if __name__ == "__main__":
+    main()
