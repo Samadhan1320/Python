@@ -10,5 +10,8 @@ def main():
     Ans = Substraction(value1,value2)
     print("Substraction is:",Ans)
 
+    Ans = multiplication(value1,value2)
+    print("Multiplication is:",Ans)
+
 if __name__ == "__main__":
     main()
