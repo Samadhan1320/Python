@@ -13,5 +13,5 @@ def main():
     Ans = addition(10.2, 10.3)
     print(Ans)
 
-if __name__ == "main()":
+if __name__ == "__main__":
     main()
