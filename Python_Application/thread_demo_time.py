@@ -1,7 +1,5 @@
 import time
 
-
-
 def SumEven(No):
     Sum = 0
 
@@ -26,7 +24,7 @@ def main():
 
     end_time = time.perf_counter()
 
-    print(f"Time Required: {end_time-start_time:4f}")
+    print(f"Time Required: {end_time-start_time:.4f}")
 
 if __name__ == "__main__":
     main()
